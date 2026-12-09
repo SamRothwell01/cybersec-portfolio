@@ -33,6 +33,9 @@ Welp, here I am at 17:30 on the 6th of September 2026 lol. | IN PROGRESS
 - Alison - Cybersecurity - Understand Threats and prevent attacks. | 26/11/2026
 - Alison - Computer Networking - LAN and the OSI model. | 26/11/2026
 - Cisco - Introduction to Cybersecurity | 26/11/2026
+
+I have 10certs now, cba typing them all out. lol
+
 ## Currently studying
 - CompTIA Security+ SY0-701 | IN PROGRESS
 - Certified Ethical Hacker (CEH) v12 | IN PROGRESS
